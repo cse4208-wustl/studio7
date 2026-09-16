@@ -14,7 +14,7 @@ If you need a refresher on the environment setup steps from the previous studios
 
 ## Exercises
 
-Record your answers in `ANSWERS.md` as you work. Include the names of everyone who worked on the studio in your first answer, and number your responses so they are easy to match to the exercises.
+Record your answers in `ANSWERS.md` as you work. 
 
 1. List the names of the people who worked together on this studio.
 
